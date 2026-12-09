@@ -93,7 +93,7 @@ $(document).ready(function () {
 
         if (abono > saldoAnterior) {
             e.preventDefault();
-            mostrarAlerta(`El abono (${abono.toFixed(2)}) no puede superar el Saldo Anterior (${saldoAnterior.toFixed(2)}).`);
+            mostrarAlerta(`El abono no puede superar el saldo pendiente de: ${saldoAnterior.toFixed(2)}`);
             $('#abono').focus();
             return;
         }
